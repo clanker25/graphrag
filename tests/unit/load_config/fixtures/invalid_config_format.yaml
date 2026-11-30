@@ -1,0 +1,8 @@
+{
+  "key": "value",
+  "invalid_yaml": false
+}
+{
+  "key": "value",
+  "invalid_yaml": true
+}
